@@ -1,0 +1,139 @@
+.capa {
+    width: 100vw;
+    height: 100vh;
+    overflow: visible;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9;
+    visibility: hidden;
+    display: grid !important;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: 70% 30%;
+}
+
+#nomeCapa {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+    transform: rotate(180deg);
+    writing-mode: vertical-rl;
+    font-size: 3.3rem;
+    background: var(--colorToneCapaDarken30P);
+
+    color: var(--colorS);
+}
+
+#slideCapa {
+    grid-column: 2;
+    grid-row: 1;
+    background: var(--colorToneCapalighten30S);
+}
+
+#slideshowcapaSlide {
+    width: 100% !important;
+    height: 100% !important;
+    border: none;
+}
+
+#dcapaSlide{
+    width: 100%;
+    height: 100%;
+    border-radius:0;
+}
+
+#credCapa {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12em;
+    background-color: var(--colorToneCapalighten60P);
+}
+
+#credCapa .iceCreamSvg {
+    color: red;
+
+    stroke: var(--colorS);
+
+    fill: var(--colorP);
+}
+
+#infCapa {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: start;
+    background: var(--colorToneCapalighten30D);
+
+    color: var(--colorP);
+}
+
+#infCapa #capaLabelCardápio {
+    width: 90%;
+    height: 27%;
+    opacity: 0.9;
+    background: var(--colorS);
+    color: rgba(15, 15, 15, 0.6);
+    font-size: 3vw;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border: solid 0.09rem black;
+    border-radius: 6rem 0.9rem 6rem 0.9rem;
+}
+
+#infCapa #capaLabelCardápio:hover {
+    opacity: 0.75;
+}
+
+#infCapa #ttlInfCapa {
+    font-family: 'Island Moments', cursive;
+    font-size: 5.1rem;
+    font-weight: 150;
+    color: rgba(15, 15, 15, 0.6);
+    z-index: 9;
+    text-shadow: 0 0 1.5px rgba(90, 90, 90, 0.3);
+}
+
+#infCapa .instCapa {
+    align-content: end;
+    font-size: 1.5rem;
+    font-family: Merriweather Sans, serif;
+    color: var(--colorToneCapaDarken96S);
+}
+
+#infCapa .telCapa {
+    color: var(--colorToneCapaDarken30D);
+    margin-top: -3vh;
+    z-index: 9;
+}
+
+#infCapa aside {
+    overflow: visible;
+}
+
+#infCapa marquee,
+#infCapa p {
+    width: 81%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+
+#infCapa p {
+    display: flex;
+    text-align: center;
+}
+
+#infCapa marquee {
+    display: none;
+}

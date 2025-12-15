@@ -1,0 +1,24 @@
+/* Estilo base da barra de rolagem para navegadores WebKit (Chrome, Safari, Edge) footer*/
+            html::-webkit-scrollbar, *::-webkit-scrollbar {
+                width: 1px;
+                height: 1px;
+            }
+            html::-webkit-scrollbar, *::-webkit-scrollbar-track {
+                background: none; /* Cor do trilho */
+            }
+
+            html::-webkit-scrollbar, *::-webkit-scrollbar-thumb {
+                background: none; 
+                border-radius: 4px;
+            }
+
+            html::-webkit-scrollbar, *::-webkit-scrollbar-thumb:hover {
+                background: var(--colorS); /* Cor ao passar o mouse */
+            }
+
+            /* Firefox */
+            html::-webkit-scrollbar, * {
+            scrollbar-width: thin; 
+            scrollbar-color: var(--colorS) transparent; /* thumb color | track color */
+            }
+            

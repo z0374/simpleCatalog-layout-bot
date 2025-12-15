@@ -1,0 +1,6 @@
+[2025-09-01 20:19:50] Arquivo de configuração não encontrado: /mnt/AL-M/Alexias-PC/victor_macedo/Documentos/DEV/templateCatalog01-CC-By-NC/templateCatalog01-CC-BY-NC/src/config.env
+[2025-09-01 20:19:53] Arquivo de configuração não encontrado: /mnt/AL-M/Alexias-PC/victor_macedo/Documentos/DEV/templateCatalog01-CC-By-NC/templateCatalog01-CC-BY-NC/src/config.env
+[2025-09-01 20:19:57] Arquivo de configuração não encontrado: /mnt/AL-M/Alexias-PC/victor_macedo/Documentos/DEV/templateCatalog01-CC-By-NC/templateCatalog01-CC-BY-NC/src/config.env
+[2025-09-01 20:46:20] Dados inválidos ou mal formatados recebidos de getJsonData: array (
+  'error' => 'cURL Error: ',
+)

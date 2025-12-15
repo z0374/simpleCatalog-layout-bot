@@ -1,0 +1,8 @@
+[submodule "lib"]
+	path = lib
+	url = https://github.com/z0374/waranas_library.git
+
+[submodule "assets/js/bot"]
+	path = assets/js/bot
+	url = https://github.com/z0374/BOT-Engine-workerCF.git
+    

@@ -1,0 +1,38 @@
+.capa {
+    grid-template-columns: 30% 70%;
+    grid-template-rows: 65% 35%;
+}
+
+#menuContentbtCapa .instCapa {
+    font-size: 0.9rem;
+}
+
+#nomeCapa {
+    font-size: 3rem;
+}
+
+#infCapa .telCapa {
+    margin-top: -3vh;
+}
+
+#infCapa #capaLabelCardápio {
+    font-size: 1.8rem;
+}
+
+#infCapa p {
+    display: none;
+}
+
+#infCapa marquee {
+    display: flex;
+}
+
+#credCapa {
+    align-items: start;
+    padding-top: 15%;
+    font-size: 9rem;
+}
+
+#slideshowcapaSlide .slideItemImg {
+    background-size: contain !important;
+}
